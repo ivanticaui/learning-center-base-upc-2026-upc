@@ -1,4 +1,4 @@
 export const environment = {
     production: false,
-    apiBasePath: 'assets/data'
+    apiBasePath: 'assets/data',
 };
